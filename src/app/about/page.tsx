@@ -3,6 +3,9 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
     title: "About | Pockit Game Corp",
+    alternates: {
+        canonical: 'https://pockit.world/about',
+    },
     description: "Learn more about Pockit Game Corp, an independent game studio founded by veterans from Zynga and Rockstar Games.",
     openGraph: {
         type: 'website',
