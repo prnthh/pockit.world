@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://pockit.world/remilio/" },
   title: "Remilio Maker",
   description: "Customize and export your Pockit Remilio character.",
 };
@@ -8,7 +9,8 @@ export const metadata: Metadata = {
 export default function PockitRemilio() {
   return (
     <iframe
-      src="/remilio/index.html"
+      id="remilio-editor"
+      src="/remilio/editor.html"
       title="Remilio Maker"
       className="block h-full w-full border-0"
     />

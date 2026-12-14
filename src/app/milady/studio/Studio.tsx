@@ -67,7 +67,7 @@ export default function Studio() {
         <div style={{ opacity: 0.7 }}>✕ or H closes this panel<br />drop a picture anywhere = bg image</div>
         <div className="linksrow">
           <a href="https://github.com/wables411/milady-tracker" target="_blank" rel="noopener noreferrer">github</a>{" · "}
-          <a href="https://pockit.world/milady" target="_blank" rel="noopener noreferrer">pockit milady</a>{" · "}
+          <a href="https://pockit.world/milady/" target="_blank" rel="noopener noreferrer">pockit milady</a>{" · "}
           <a href="https://remilia.net" target="_blank" rel="noopener noreferrer">remilia.net</a>
         </div>
       </section>

@@ -4,14 +4,14 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
     title: "About | Pockit Game Corp",
     alternates: {
-        canonical: 'https://pockit.world/about',
+        canonical: 'https://pockit.world/about/',
     },
     description: "Learn more about Pockit Game Corp, an independent game studio founded by veterans from Zynga and Rockstar Games.",
     openGraph: {
         type: 'website',
         title: 'About | Pockit Game Corp',
         description: 'Learn more about Pockit Game Corp, an independent game studio founded by veterans from Zynga and Rockstar Games.',
-        url: 'https://pockit.world/about',
+        url: 'https://pockit.world/about/',
         images: 'https://pockit.world/ui/logos/pockitlogo.png',
     },
     twitter: {

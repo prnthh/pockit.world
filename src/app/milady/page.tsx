@@ -3,13 +3,16 @@ import type { Metadata } from "next";
 import { PockitViewer } from "./PockitViewer";
 
 export const metadata: Metadata = {
+    alternates: {
+        canonical: 'https://pockit.world/milady/',
+    },
     title: "Pockit Milady | 3D Interactive NFTs",
     description: "Pockit Milady is a collection of 1111 3D Interactive NFTs inspired by Milady Maker. Console in your Ethereum wallet.",
     openGraph: {
         type: 'website',
         title: 'Pockit Milady | 3D Interactive NFTs',
         description: 'Pockit Milady is a collection of 1111 3D Interactive NFTs inspired by Milady Maker. Console in your Ethereum wallet.',
-        url: 'https://pockit.world/milady',
+        url: 'https://pockit.world/milady/',
         images: 'https://pockit.world/ui/logos/pockitlogo.png',
     },
     twitter: {

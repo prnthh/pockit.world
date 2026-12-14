@@ -52,7 +52,7 @@ export function PockitViewer() {
                         ⬇ VRM
                     </a>
                     <a
-                        href={`/milady/studio?milady=${id}`}
+                        href={`/milady/studio/?milady=${id}`}
                         className="flex items-center gap-1 bg-yellow-300 rounded-2xl px-3 py-2 text-xs font-bold shadow-[0_4px_20px_0px_rgba(0,0,0,0.2),_inset_0px_-2px_6px_3px_rgba(255,255,255,0.6)] active:translate-y-[2px] active:shadow-[0_1px_4px_rgba(0,0,0,0.15)] transition-transform select-none whitespace-nowrap"
                     >
                         Open in Studio

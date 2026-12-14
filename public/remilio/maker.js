@@ -27,11 +27,14 @@ const skinMats = new Set(),
   hairMats = new Set();
 let model, renderer, controls, camera, scene, box;
 let hairOptions = new Map();
+// Keep shared settings in the address bar when embedded on the Remilio page.
+const settingsWindow = window.frameElement?.id === "remilio-editor" ? window.parent : window;
 const urlFields = ["name", "skin", "hair", "hairStyle", "top", "headAccessory", "angry"];
 const initialSettings = Object.fromEntries(urlFields.map((id) => [id, $(id).value]));
 let settingsReady = false, restoringSettings = false;
 function syncSettingsURL() {
   if (!settingsReady || restoringSettings) return;
+  const { location, history } = settingsWindow;
   const url = new URL(location.href);
   for (const id of urlFields) url.searchParams.set(id, $(id).value);
   url.searchParams.set("mouth", String(selectedMouth));
@@ -42,7 +45,7 @@ function restoreSettingsURL() {
   if (!settingsReady) return;
   restoringSettings = true;
   try {
-    const params = new URLSearchParams(location.search);
+    const params = new URLSearchParams(settingsWindow.location.search);
     for (const kind of ["skin", "hair"]) {
       const raw = params.get(kind) || "";
       const hex = raw.startsWith("#") ? raw : "#" + raw;
@@ -67,7 +70,10 @@ function restoreSettingsURL() {
     restoringSettings = false;
   }
 }
-window.addEventListener("popstate", restoreSettingsURL);
+settingsWindow.addEventListener("popstate", restoreSettingsURL);
+window.addEventListener("pagehide", () => {
+  settingsWindow.removeEventListener("popstate", restoreSettingsURL);
+});
 function selectHairStyle(id) {
   if (!hairOptions.has(id)) return;
   $("hairStyle").value = id;
