@@ -53,6 +53,13 @@ export default function Home() {
 
                 <hr className="w-full border-t-2 border-gray-300 my-4" />
 
+                <Link href="/milady/maker/" className="w-full">
+                    <img src="/ui/milady-maker.jpeg" alt="" className="w-full rounded-lg mb-4" />
+                    3D Milady Maker: Generate a custom Pockit Milady and download it as a GLB or VRM file.
+                </Link>
+
+                <hr className="w-full border-t-2 border-gray-300 my-4" />
+
                 <div>
                     <a href="https://miladyvrm.lawb.xyz/tracker/?utm_source=pockit.world&utm_medium=referral" target="_blank" rel="noopener noreferrer">
                         <img src="/ui/milady-tracker.jpg" alt="Pockit Milady VRM Tracker" className="w-full rounded-lg mb-4" />

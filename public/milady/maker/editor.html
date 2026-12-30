@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Milady Maker</title>
+    <link rel="canonical" href="https://pockit.world/milady/maker/" />
+
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.184.0/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.184.0/examples/jsm/"
+        }
+      }
+    </script>
+    <link rel="stylesheet" href="/remilio/maker.css">
+</head>
+  <body class="remilio-page">
+    <div class="page-scroll">
+      <main class="window">
+        <div class="titlebar">Milady Maker</div>
+        <input
+          class="name"
+          id="name"
+          aria-label="Character name"
+          placeholder="Character name"
+          maxlength="48"
+        />
+        <div class="workspace">
+          <section class="preview-frame" aria-label="Character preview">
+            <div class="card" id="card">
+              <canvas
+                id="canvas"
+                aria-label="Interactive 3D character. Drag to rotate and scroll to zoom."
+              ></canvas>
+              <div class="caption">
+                <strong id="caption">Pockit Milady</strong>
+              </div>
+              <div class="loading" id="loading">Loading…</div>
+            </div>
+            <p class="hint">Drag to rotate · Scroll to zoom</p>
+          </section>
+          <aside class="panel">
+            <h1>Appearance</h1>
+            <div class="field">
+              <span class="label" id="animationLabel">Animation:</span>
+              <div
+                id="animation"
+                class="button-row"
+                role="group"
+                aria-labelledby="animationLabel"
+              >
+                <button
+                  type="button"
+                  class="bevel"
+                  data-animation=""
+                  aria-pressed="true"
+                  disabled
+                >
+                  Rest pose
+                </button>
+              </div>
+            </div>
+            <div id="traits"></div>
+            <div class="actions">
+              <button class="bevel" id="random" disabled>Random</button
+              ><button class="bevel" id="save" disabled>Save PNG</button
+              ><button class="bevel" id="saveGlb" disabled>Save GLB</button
+              ><button class="bevel" id="saveVrm" disabled>Save VRM</button
+              ><button class="bevel reset" id="reset" disabled>
+                Reset appearance
+              </button>
+            </div>
+            <div class="status" id="status" role="status">
+              Loading character…
+            </div>
+          </aside>
+        </div>
+
+      </main>
+    </div>
+    <script type="module" src="./maker.js"></script>
+  </body>
+</html>
